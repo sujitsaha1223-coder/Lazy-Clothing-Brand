@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        body { margin: 0; font-family: 'Inter', sans-serif; background-color: #F9F9F9; }
+        nav { display: flex; justify-content: space-between; padding: 20px 5%; align-items: center; }
+        .hero { 
+            height: 80vh; 
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1523381210434-271e8be1f52b'); 
+            background-size: cover;
+            display: flex; flex-direction: column; justify-content: center; align-items: center;
+            color: white; text-align: center;
+        }
+        .hero h1 { font-size: 4rem; text-transform: uppercase; letter-spacing: 5px; }
+        .btn { 
+            padding: 15px 40px; background: white; color: black; 
+            text-decoration: none; font-weight: bold; transition: 0.3s;
+        }
+        .btn:hover { background: #E5E1D8; }
+    </style>
+</head>
+<body>
+    <nav>
+        <strong>AURA</strong>
+        <div>Shop • Collections • About</div>
+        <div>Cart (0)</div>
+    </nav>
+    <header class="hero">
+        <h1>Essentials for Life</h1>
+        <p>Sustainable. Ethical. Timeless.</p><br>
+        <a href="#" class="btn">SHOP THE DROP</a>
+    </header>
+</body>
+</html>
